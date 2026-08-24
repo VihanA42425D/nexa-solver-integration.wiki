@@ -1,12 +1,12 @@
 # Resources
 
-This directory points to canonical public artifacts. Prefer these links over copied values in secondary documentation.
+Use these canonical public artifacts for integration and verification.
 
 ## Repository and documentation
 
 - [Main repository](https://github.com/VihanA42425D/nexa-solver-integration)
 - [README](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/README.md)
-- [Public documentation site](https://vihana42425d.github.io/nexa-solver-integration/)
+- [Public documentation site](https://docs.vsnexa.com/)
 - [Integration guide](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/docs/integration-guide.md)
 - [Architecture](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/docs/architecture.md)
 - [Security policy](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/SECURITY.md)
@@ -64,7 +64,6 @@ This directory points to canonical public artifacts. Prefer these links over cop
 - [Indexing README](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/indexing/README.md)
 - [Indexing manifest](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/indexing/indexing-manifest.json)
 - [External deployment evidence](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/indexing/external-deployments.json)
-- [Deployment handoff](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/indexing/DEPLOYMENT_HANDOFF.md)
 
 ## Verification
 

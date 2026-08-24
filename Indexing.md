@@ -25,12 +25,6 @@ The package consumes public on-chain events defined by the canonical [event cata
 
 The [indexing manifest](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/indexing/indexing-manifest.json) records the generated package state and paths.
 
-## External infrastructure boundary
-
-Published deployments run on managed external indexing infrastructure. The external indexers consume their own RPC infrastructure; Nexa does not self-host a Graph Node, Firehose, Substreams endpoint, or chain RPC for this package.
-
-The package has no Nexa runtime or execution dependency and does not introduce a Nexa-side polling worker. See the [indexing README](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/indexing/README.md) and [deployment handoff](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/indexing/DEPLOYMENT_HANDOFF.md).
-
 ## Canonical resources
 
 - [Indexing package](https://github.com/VihanA42425D/nexa-solver-integration/tree/main/indexing)

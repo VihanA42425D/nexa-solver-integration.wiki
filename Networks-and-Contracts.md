@@ -28,7 +28,7 @@ This relationship does not make the Wiki, HTTP discovery metadata, or passive in
 
 ## Deterministic deployment evidence
 
-The public repository documents the same deterministic component addresses and runtime bytecode across Base, BNB Smart Chain, and HyperEVM. Rather than copying those values here, verify them in:
+Verify the deterministic component addresses and runtime bytecode for Base, BNB Smart Chain, and HyperEVM using:
 
 - the [root README contract table](https://github.com/VihanA42425D/nexa-solver-integration#verified-mainnet-contracts);
 - the [on-chain discovery fingerprint](https://solver.vsnexa.com/.well-known/nexa-onchain-discovery.json);

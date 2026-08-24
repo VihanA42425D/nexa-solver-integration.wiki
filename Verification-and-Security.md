@@ -1,6 +1,6 @@
 # Verification & Security
 
-This page is limited to verification evidence and trust boundaries already published in the public integration repository. It does not describe private security controls, custody, wallets, infrastructure, or monitoring.
+Verify discovery, artifacts, Feed signatures, and execution authority before use.
 
 ## Public verification layers
 
@@ -40,10 +40,9 @@ The repository documents reproducible verification commands in its [release veri
 | Verified Signed Feed | Authority for current live route terms |
 | Execution Permit | Final execution authority |
 | Graph / Substreams / analytics | Passive, non-authoritative projections |
-| Wiki | Explanatory navigation only |
 
-## Public-package secret boundary
+## Protect credentials
 
-The [public integration manifest](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/manifest.json) declares a public-surface-only package and explicitly excludes private infrastructure and policy details. The public repository exposes no deploy command or production secret. Examples keep signing in the integrating wallet or bot; operators must never commit private keys, credentials, seed phrases, or private RPC URLs.
+Keep signing in the integrating wallet or bot. Never commit private keys, credentials, seed phrases, or private RPC URLs.
 
 Report suspected vulnerabilities according to the repository's [security policy](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/SECURITY.md), not through a public disclosure containing sensitive details.

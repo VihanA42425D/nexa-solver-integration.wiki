@@ -45,11 +45,11 @@ See [Solver Integration](Solver-Integration) for the evidence-linked lifecycle.
 | BNB Smart Chain | 56 |
 | HyperEVM | 999 |
 
-Exact Nexa network identifiers and current deployment metadata belong in the canonical [network IDs](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/networks/network-ids.json) and [public integration bundle](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/nexa-mainnet-v6.json), not in this Wiki.
+See the canonical [network IDs](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/networks/network-ids.json) and [public integration bundle](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/nexa-mainnet-v6.json) for current identifiers and deployment metadata.
 
 ## Authority boundary
 
-The public documentation defines a narrow authority chain:
+Verify each authority layer in order:
 
 1. the on-chain Registry and Router establish protocol identity and on-chain state;
 2. the cryptographically verified Signed Feed is authoritative for current live route terms; and
