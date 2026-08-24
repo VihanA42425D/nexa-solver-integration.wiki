@@ -1,0 +1,1 @@
+[Main repository](https://github.com/VihanA42425D/nexa-solver-integration) - [Canonical discovery](https://solver.vsnexa.com/.well-known/nexa-solver.json) - [Public documentation](https://vihana42425d.github.io/nexa-solver-integration/)
