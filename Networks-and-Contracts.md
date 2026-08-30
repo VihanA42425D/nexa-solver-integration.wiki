@@ -24,7 +24,7 @@ This page covers only the public, solver-facing Mainnet V6 deployment surface. U
 
 The Discovery Facade provides an on-chain path to the canonical discovery URI and its published identities. The Registry and Router establish protocol identity and on-chain state. Live route terms are separately authorized by the Signed Feed, while execution requires a valid Execution Permit.
 
-This relationship does not make the Wiki, HTTP discovery metadata, or passive indexers an execution authority.
+This relationship does not make the Wiki, HTTP discovery metadata, or external indexers an execution authority.
 
 ## Deterministic deployment evidence
 

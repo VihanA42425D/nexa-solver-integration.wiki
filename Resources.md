@@ -58,7 +58,7 @@ Use these canonical public artifacts for integration and verification.
 - [Cross-language test vectors](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/sdk-spec/test-vectors.json)
 - [SDK implementations](https://github.com/VihanA42425D/nexa-solver-integration/tree/main/sdks)
 
-## Passive indexing
+## External indexing
 
 - [Indexing package](https://github.com/VihanA42425D/nexa-solver-integration/tree/main/indexing)
 - [Indexing README](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/indexing/README.md)

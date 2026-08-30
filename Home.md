@@ -1,12 +1,12 @@
 # Nexa Mainnet V6 Solver Integration
 
-Nexa's public Mainnet V6 integration repository provides machine-readable discovery, verified solver-facing contract identities, a signed Feed protocol, execution Permit APIs, interoperability material, SDKs, and passive indexing packages.
+Nexa's public Mainnet V6 integration repository provides machine-readable discovery, verified solver-facing contract identities, a signed Feed protocol, execution Permit APIs, interoperability material, SDKs, and external indexing packages.
 
 It is intended for:
 
 - solvers and solver operators;
 - aggregators and wallets;
-- passive indexers and scanners;
+- external indexers and scanners;
 - intent frameworks; and
 - SDK and API integrators.
 
@@ -63,6 +63,6 @@ The Graph, Substreams, scanners, analytics, and this Wiki are non-authoritative 
 - [Networks & Contracts](Networks-and-Contracts) - verified public deployment surface
 - [SDKs](SDKs) - cross-language contract and implementations
 - [Standards](Standards) - ERC-7683 and OIF compatibility boundaries
-- [Indexing](Indexing) - passive Graph and Substreams projections
+- [Indexing](Indexing) - Graph and Substreams projections
 - [Verification & Security](Verification-and-Security) - public evidence and trust boundaries
 - [Resources](Resources) - canonical files, endpoints, and examples

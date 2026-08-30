@@ -1,6 +1,6 @@
 # Indexing
 
-The repository includes passive, external indexing packages for public Nexa V6 on-chain events. They do not publish routes, authorize terms, issue Permits, execute transactions, or replace canonical runtime state.
+The repository includes external indexing packages for public Nexa V6 on-chain events. They do not publish routes, authorize terms, issue Permits, execute transactions, or replace canonical runtime state.
 
 > **Authority boundary:** The on-chain Registry/Router, verified Signed Feed, and Execution Permit retain their documented roles. Graph and Substreams outputs are non-authoritative discovery and analytics projections.
 

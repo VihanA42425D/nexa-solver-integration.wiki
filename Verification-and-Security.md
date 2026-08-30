@@ -39,7 +39,7 @@ The repository documents reproducible verification commands in its [release veri
 | Registry / Router | Protocol identity and public on-chain state |
 | Verified Signed Feed | Authority for current live route terms |
 | Execution Permit | Final execution authority |
-| Graph / Substreams / analytics | Passive, non-authoritative projections |
+| Graph / Substreams / analytics | Non-authoritative projections |
 
 ## Protect credentials
 
