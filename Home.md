@@ -16,6 +16,9 @@ It is intended for:
 
 | Canonical surface | Use |
 | --- | --- |
+| [Nexa DEX](https://dex.vsnexa.com/) | Request and execute a supported transfer from a connected wallet. |
+| [Aggregator API](https://api.vsnexa.com/) | Add public quote, build, catalog, and status operations to an application. |
+| [Aggregator OpenAPI](https://api.vsnexa.com/openapi.json) | Generate or validate an Aggregator API client. |
 | [Solver discovery](https://solver.vsnexa.com/.well-known/nexa-solver.json) | Start an automated solver, wallet, or aggregator integration. |
 | [On-chain discovery fingerprint](https://solver.vsnexa.com/.well-known/nexa-onchain-discovery.json) | Inspect public selectors, events, identities, and verification references. |
 | [Standards discovery](https://solver.vsnexa.com/.well-known/nexa-standards.json) | Discover the published ERC-7683 and OIF compatibility surface. |
@@ -59,6 +62,8 @@ The Graph, Substreams, scanners, analytics, and this Wiki are non-authoritative 
 
 ## Wiki guide
 
+- [Swap & Bridge](Swap-and-Bridge) - direct wallet transfers and tracking
+- [Aggregator API](Aggregator-API) - quote, build, catalog, and status integration
 - [Solver Integration](Solver-Integration) - public API and execution lifecycle
 - [Networks & Contracts](Networks-and-Contracts) - verified public deployment surface
 - [SDKs](SDKs) - cross-language contract and implementations

@@ -7,12 +7,18 @@ Use these canonical public artifacts for integration and verification.
 - [Main repository](https://github.com/VihanA42425D/nexa-solver-integration)
 - [README](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/README.md)
 - [Public documentation site](https://docs.vsnexa.com/)
+- [Swap & Bridge guide](https://docs.vsnexa.com/dex/)
+- [Aggregator API guide](https://docs.vsnexa.com/aggregator-api/)
 - [Integration guide](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/docs/integration-guide.md)
 - [Architecture](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/docs/architecture.md)
 - [Security policy](https://github.com/VihanA42425D/nexa-solver-integration/blob/main/SECURITY.md)
 
 ## Discovery and API
 
+- [Nexa DEX](https://dex.vsnexa.com/)
+- [Aggregator API](https://api.vsnexa.com/)
+- [Aggregator discovery manifest](https://api.vsnexa.com/.well-known/nexa-aggregator.json)
+- [Aggregator OpenAPI](https://api.vsnexa.com/openapi.json)
 - [Canonical solver discovery endpoint](https://solver.vsnexa.com/.well-known/nexa-solver.json)
 - [On-chain discovery endpoint](https://solver.vsnexa.com/.well-known/nexa-onchain-discovery.json)
 - [Standards discovery endpoint](https://solver.vsnexa.com/.well-known/nexa-standards.json)
